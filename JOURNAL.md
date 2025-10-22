@@ -19,3 +19,17 @@ Still need to figure out how to manage the LiPo battery system thingie.
 ![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDEwMiwicHVyIjoiYmxvYl9pZCJ9fQ==--9e665b864faf2d7cec4bb7065e29bc6a11c1e656/image.png)
   
 
+## 10/22/2025 - Battery Management System reading & schematic  
+
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDQyMSwicHVyIjoiYmxvYl9pZCJ9fQ==--7542c1c391e8371ea4ef8879e54ccbe193488000/image.png)
+
+Spent some time working out assigning pins after reading the esp32 wroom datasheet.
+I went from having 3 REs to 2.
+
+this is my first time working with something that connects to mains, I had to do some reading on safety measures and ended up choosing the charging IC and fuse.
+
+I need to continue working on this management system and do a bit of reading on LiPo safety.. and then choose a battery.
+
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDQyMywicHVyIjoiYmxvYl9pZCJ9fQ==--f38ba62f9a925a35ce161e251dd55905a33226cb/image.png)
+   
+
