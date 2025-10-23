@@ -33,3 +33,16 @@ I need to continue working on this management system and do a bit of reading on 
 ![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDQyMywicHVyIjoiYmxvYl9pZCJ9fQ==--f38ba62f9a925a35ce161e251dd55905a33226cb/image.png)
    
 
+## 10/23/2025 - become sad - start learning electronics  
+
+ok so ever since last time I started working on the BMS
+and then.... I realised I don't understand anything - I can read the docs and make the schematic, but I have no idea if this is 100% right and if so, how?
+
+which is why I decided to actually learn all basic stuff that I did not know yet - decoup caps, LiPo safety, resistors - where and why?
+and so on..
+
+im still yet to finish this learning electronics spree 😭
+
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDcxNCwicHVyIjoiYmxvYl9pZCJ9fQ==--0c11d78b0d708c11e74c6f9729bb89d0804f3c2b/image.png)
+  
+
